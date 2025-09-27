@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Ivair Junior</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Entre em Contato</h1>
+        <nav>
+            <a href="index.html">← Voltar ao Currículo</a>
+        </nav>
+    </header>
+
+    <main>
+        <form>
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <label>Nome*: <input type="text" name="nome" required></label><br>
+                <label>E-mail*: <input type="email" name="email" required></label><br>
+                <label>Idade*: <input type="number" name="idade" min="18" max="100" required></label><br>
+                <label>Telefone*: <input type="tel" name="telefone" required></label><br>
+                <label>Data de Nascimento: <input type="date" name="nascimento"></label><br>
+                <label>Sexo:
+                    <select name="sexo">
+                        <option value="">Selecione</option>
+                        <option value="M">Masculino</option>
+                        <option value="F">Feminino</option>
+                    </select>
+                </label><br>
+                <label>Estado Civil:
+                    <select name="estado_civil">
+                        <option value="">Selecione</option>
+                        <option value="solteiro">Solteiro(a)</option>
+                        <option value="casado">Casado(a)</option>
+                        <option value="divorciado">Divorciado(a)</option>
+                    </select>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dados da Empresa</legend>
+                <label>CNPJ: <input type="text" name="cnpj"></label><br>
+                <label>Razão Social: <input type="text" name="razao_social"></label><br>
+                <label>Ramo de Atuação: <input type="text" name="ramo"></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Endereço</legend>
+                <label>CEP*: <input type="text" name="cep" required></label><br>
+                <label>Tipo de Logradouro*:
+                    <select name="tipo_logradouro" required>
+                        <option value="">Selecione</option>
+                        <option value="rua">Rua</option>
+                        <option value="avenida">Avenida</option>
+                        <option value="praca">Praça</option>
+                    </select>
+                </label><br>
+                <label>Logradouro*: <input type="text" name="logradouro" required></label><br>
+                <label>Cidade*: <input type="text" name="cidade" required></label><br>
+                <label>Estado*: <input type="text" name="estado" required></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Descrição do Interesse</legend>
+                <textarea name="descricao" rows="5" cols="50" placeholder="Descreva detalhadamente seu interesse..."></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Outros</legend>
+                <p>Áreas de Interesse (marque todas que se aplicam):</p>
+                <label><input type="checkbox" name="areas[]" value="frontend"> Frontend</label><br>
+                <label><input type="checkbox" name="areas[]" value="backend"> Backend</label><br>
+                <label><input type="checkbox" name="areas[]" value="mobile"> Mobile</label><br>
+                <label><input type="checkbox" name="areas[]" value="design"> Design</label><br>
+
+                <p>Modalidade de Trabalho Preferida:</p>
+                <label><input type="radio" name="modalidade" value="presencial"> Presencial</label><br>
+                <label><input type="radio" name="modalidade" value="remoto"> Remoto</label><br>
+                <label><input type="radio" name="modalidade" value="hibrido"> Híbrido</label>
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </form>
+    </main>
+</body>
+</html>
